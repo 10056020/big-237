@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ma page personnelle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="content">
+    <div class="content-left">
+      <h1>Prénom Nom</h1>
+      <p>Je suis étudiant(e) en informatique. Voici quelques informations sur moi.</p>
+
+      <h2>Mes centres d'intérêt</h2>
+      <ul>
+        <li>Programmation</li>
+        <li>Musique</li>
+        <li>Sport</li>
+      </ul>
+
+      <h2>Mes liens</h2>
+      <p><a href="https://www.example.com">Mon site préféré</a></p>
+    </div>
+
+    <div class="content-right">
+      <img class="photo" src="photo.jpg" alt="Ma photo">
+    </div>
+  </div>
+</body>
+</html>.  body {
+  background: #dfe8f3;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+h1 { font-size: 32px; color: #1f3a5f; margin: 0 0 15px 0; }
+h2 { font-size: 22px; color: #2d5a8c; margin: 20px 0 10px 0; }
+p  { font-size: 16px; color: #333333; margin: 0 0 10px 0; }
+ul { font-size: 16px; color: #333333; padding-left: 20px; }
+a  { font-size: 16px; color: #c0392b; }
+
+.content {
+  display: flex;
+  margin: 40px;
+}
+
+.content-left {
+  width: 60%;
+  background: white;
+  margin: 10px;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.content-right {
+  width: 40%;
+  background: white;
+  margin: 10px;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
